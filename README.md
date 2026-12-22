@@ -1,16 +1,18 @@
-## Hi there 👋
+# Merhaba! 👋
 
-<!--
-**emrebeyaziit/emrebeyaziit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ben Muharrem Emre Beyazıt,İstanbul Topkapı Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.
 
-Here are some ideas to get you started:
+**Java Backend** geliştirme alanında kendimi geliştiriyorum, **yapay zeka** alanına da ilgi duyuyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Yazılımın yanında **ESP32 ve benzeri geliştirme kartlarıyla** donanım projeleri yapmaktan da keyif alıyorum. Yazdığım kodun gerçek dünyada bir şeyleri çalıştırdığını görmek hoşuma gidiyor.
+
+Tercih ettiğim araçlar **VS Code** ve **IntelliJ IDEA**.
+
+- 🔭 Şu anda **Java Backend** ve **gömülü sistemler** üzerine çalışıyorum.
+- 🌱 **Java** ve **yapay zeka** öğreniyorum.
+- 👯 **Backend ve ESP32 projeleri**  yapmaktayım.
+- 📫 Bana ulaşmak için: [Linkedln] (https://www.linkedin.com/in/muharrem-emre-beyaz%C4%B1t-99a867318/)
+
+## 🚀 Projelerimden bazıları
+
+- **Adaptif Trafik Sistemi**: ESP32 ile geliştirilen, trafik yoğunluğuna göre ışık sürelerini ayarlayan bir sistem.
