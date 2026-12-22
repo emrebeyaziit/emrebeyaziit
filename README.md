@@ -11,7 +11,7 @@ Tercih ettiğim araçlar **VS Code** ve **IntelliJ IDEA**.
 - 🔭 Şu anda **Java Backend** ve **gömülü sistemler** üzerine çalışıyorum.
 - 🌱 **Java** ve **yapay zeka** öğreniyorum.
 - 👯 **Backend ve ESP32 projeleri**  yapmaktayım.
-- 📫 Bana ulaşmak için: [Linkedln] (https://www.linkedin.com/in/muharrem-emre-beyaz%C4%B1t-99a867318/)
+- 📫 Bana ulaşmak için: [LinkedIn](https://www.linkedin.com/in/muharrem-emre-beyazıt)
 
 ## 🚀 Projelerimden bazıları
 
